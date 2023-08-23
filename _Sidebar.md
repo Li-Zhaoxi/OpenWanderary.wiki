@@ -5,9 +5,9 @@
     * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [API Reference](http://onevcat.github.io/Kingfisher/)
 
-## Migration Guide
+## Examples
 
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [BPU](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
 * [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
 
 ## Communication
