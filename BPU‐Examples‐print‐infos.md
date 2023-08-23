@@ -1,9 +1,9 @@
-
-
-BPU相关例子可参考[examples/BPU](https://github.com/Li-Zhaoxi/OpenWanderary/tree/main/examples/BPU)。
-
-
 ## [print-infos] BIN模型信息打印
+
+该例子源码可参考[examples/BPU/print-infos.cpp](https://github.com/Li-Zhaoxi/OpenWanderary/tree/main/examples/BPU/print-infos.cpp)。
+
+
+
 该例子用于打印BIN模型的输入输出Tensor信息，其关联两个参数：
 - `binpath`：[必选] BIN模型文件目录。
 - `mode`：[可选]信息打印模式，可以通过API或wdr封装的类对模型文件进行打印，可选参数为`class`和`wdrapi`。
