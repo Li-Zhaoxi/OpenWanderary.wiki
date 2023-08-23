@@ -6,8 +6,9 @@
 * [API Reference](http://onevcat.github.io/Kingfisher/)
 
 ## Examples
-
-* [BPU](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+https://github.com/Li-Zhaoxi/OpenWanderary/wiki/BPU‐Examples‐print‐infos
+* BPU
+  * [[print‐infos] 查看模型输入输出信息](https://github.com/Li-Zhaoxi/OpenWanderary/wiki/BPU‐Examples‐print‐infos)
 * [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
 
 ## Communication
